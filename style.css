@@ -1,0 +1,146 @@
+/* ===== Luxury iOS Background ===== */
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "San Francisco", sans-serif;
+    background: radial-gradient(circle at top, #0f0f0f, #000000 70%);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===== Glass Card (iOS Luxury) ===== */
+
+.card {
+    width: 95%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 35px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(40px);
+    box-shadow: 
+        0 0 30px rgba(0,255,255,0.15),
+        inset 0 0 20px rgba(255,255,255,0.05);
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* ===== 3D Animated Apple Watch Ring ===== */
+
+.circle {
+    position: relative;
+    width: 230px;
+    height: 230px;
+    margin: auto;
+    perspective: 800px;
+}
+
+svg {
+    transform: rotate(-90deg);
+    filter: drop-shadow(0 0 15px #00ffff);
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,100% { transform: rotate(-90deg) translateY(0px); }
+    50% { transform: rotate(-90deg) translateY(-8px); }
+}
+
+.bg {
+    stroke: rgba(255,255,255,0.1);
+    stroke-width: 14;
+    fill: none;
+}
+
+.progress {
+    stroke: #00ffff;
+    stroke-width: 14;
+    fill: none;
+    stroke-linecap: round;
+    stroke-dasharray: 628;
+    stroke-dashoffset: 628;
+    transition: stroke-dashoffset 0.05s linear;
+}
+
+/* Neon Glow Animation */
+
+.progress {
+    animation: neonPulse 2s infinite alternate;
+}
+
+@keyframes neonPulse {
+    from { filter: drop-shadow(0 0 10px #00ffff); }
+    to { filter: drop-shadow(0 0 25px #00ffff); }
+}
+
+#display {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+/* ===== Smooth Button Effects ===== */
+
+.icon-btn {
+    background: rgba(255,255,255,0.07);
+    border: none;
+    padding: 14px;
+    margin: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 0 10px rgba(0,255,255,0.2);
+}
+
+.icon-btn img {
+    width: 48px;
+    height: 48px;
+}
+
+.icon-btn:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 20px #00ffff;
+}
+
+.icon-btn:active {
+    transform: scale(0.9);
+}
+
+/* ===== Dynamic Neon Theme ===== */
+
+body.neon {
+    background: radial-gradient(circle at center, #001f3f, #000000 70%);
+}
+
+body.neon .progress {
+    stroke: #ff00ff;
+    animation: neonPulsePink 2s infinite alternate;
+}
+
+@keyframes neonPulsePink {
+    from { filter: drop-shadow(0 0 10px #ff00ff); }
+    to { filter: drop-shadow(0 0 25px #ff00ff); }
+}
+
+/* ===== Lap Section ===== */
+
+#laps {
+    list-style: none;
+    padding: 0;
+    max-height: 160px;
+    overflow-y: auto;
+    margin-top: 20px;
+}
+
+#laps li {
+    padding: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ultimate Pro Stopwatch</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<header class="top-bar">
+    <h2>⌚ Ultimate Stopwatch</h2>
+    <div>
+        <button id="modeToggle">⏳</button>
+        <button id="themeToggle">🌙</button>
+    </div>
+</header>
+
+<main class="card">
+
+    <!-- Apple Watch Ring -->
+    <div class="circle">
+        <svg width="220" height="220">
+            <circle cx="110" cy="110" r="100" class="bg"></circle>
+            <circle cx="110" cy="110" r="100"
+                    class="progress"
+                    id="progressCircle"></circle>
+        </svg>
+        <div id="display">00:00:00:00</div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button onclick="start()">▶</button>
+        <button onclick="pause()">⏸</button>
+        <button onclick="reset()">⟳</button>
+        <button onclick="lap()">🏁</button>
+        <button onclick="exportPDF()">📄</button>
+        <button onclick="exportChartImage()">📊</button>
+    </div>
+
+    <!-- Graph -->
+    <canvas id="lapChart"></canvas>
+
+    <!-- Laps -->
+    <ul id="laps"></ul>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
